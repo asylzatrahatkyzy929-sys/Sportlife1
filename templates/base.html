@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="kk"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#130e20"><title>{{ title|default('SportLife') }}</title>
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+<script defer src="{{ url_for('static',filename='app.js') }}"></script></head>
+<body data-theme="{{ g.user.theme if g.user else 'dark' }}">
+{% macro token() %}<input type="hidden" name="csrf" value="{{ csrf }}">{% endmacro %}
+{% macro logo() %}<a class="brand" href="/"><b>↗</b><span>Sport<i>Life</i></span></a>{% endmacro %}
+{% block body %}{% endblock %}
+</body></html>

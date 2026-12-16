@@ -1,0 +1,6 @@
+$env:PGHOST = "localhost"
+$env:PGPORT = "5432"
+$env:PGDATABASE = "SportLife"
+$env:PGUSER = "postgres"
+$env:PGPASSWORD = "Postgres123!"
+$env:SPORTLIFE_SECRET = "404rrkhzz404"

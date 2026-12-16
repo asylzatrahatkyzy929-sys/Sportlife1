@@ -1,0 +1,91 @@
+:root{color-scheme:dark;--bg:#110d1b;--panel:#1c152a;--line:#382a4d;--text:#fbf6ff;--muted:#bfb2cd;--pink:#ff8dd7;--violet:#ad78ff;--mint:#7fe6bc}
+*{box-sizing:border-box}body{margin:0;color:var(--text);background:radial-gradient(ellipse at 85% 0,#311b45 0,transparent 50%),var(--bg);font:15px/1.5 system-ui,sans-serif;min-height:100vh}
+a{color:var(--pink);text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #ffd9f4;outline-offset:3px}
+h1,h2,p{margin:0}h1,h2{line-height:1.12;letter-spacing:-.035em}h1{font-size:clamp(27px,4vw,44px)}h2{font-size:23px}p,small{color:var(--muted)}
+.layout{display:grid;grid-template-columns:242px minmax(0,1fr);min-height:100vh}aside{padding:30px 14px;background:#130e20;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:24px;max-height:100vh;position:sticky;top:0;overflow:auto}
+.brand{display:inline-flex;align-items:center;gap:11px;color:white;font-size:26px;font-weight:900;letter-spacing:-.06em}.brand b,.tile,.profile span{display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,#7838bf,#d04ca1);color:white;width:40px;height:40px;flex:none}.brand i{color:var(--pink);font-style:normal}
+nav{display:grid;gap:6px}nav a{display:flex;align-items:center;gap:10px;min-height:40px;padding:7px 10px;color:var(--muted);border:1px solid transparent;border-radius:11px;font-weight:650;font-size:13px}nav a span{font-size:19px;color:var(--violet)}nav a:hover,nav .active{background:#30213f;border-color:#573b72;color:#fff}
+.logout{margin-top:auto}.workspace{width:100%;max-width:1360px;margin:0 auto;padding:26px clamp(16px,3vw,44px) 38px;align-self:start}
+.top,.section-head{display:flex;justify-content:space-between;align-items:center;gap:14px}.top{margin-bottom:20px}.eyebrow{font-size:10px;font-weight:850;letter-spacing:.17em;color:var(--pink);display:block;margin-bottom:6px}.profile{display:flex;align-items:center;gap:8px;font-weight:700;max-width:45%;overflow-wrap:anywhere}.profile span{width:35px;height:35px}
+.hero,.auth-photo{background:linear-gradient(90deg,#180e2b 5%,#1b0f2b 26%,#210f29aa 47%,transparent 76%),url('hero-fitness.png') right 28%/cover no-repeat,#211331}.hero{border-radius:22px;border:1px solid #573570;padding:26px 30px;min-height:244px;display:flex;align-items:center;box-shadow:0 12px 36px #08050f65}.hero>div{max-width:460px}.hero h2,.auth-photo h1{font-weight:900;font-size:clamp(33px,5vw,57px);letter-spacing:-.06em}em{color:#ff98de;font-style:normal}.hero p{margin:8px 0 17px;max-width:300px;color:#e9d7f0}
+.primary,.secondary,.quiet,.icon{border-radius:10px;padding:9px 15px;min-height:40px;font-weight:750}.primary{background:linear-gradient(105deg,#d4a2ff,#ff91d4);color:#231129;border:1px solid transparent;box-shadow:0 5px 20px #dd75d432}.secondary,.quiet,.icon{background:#2b1e3c;border:1px solid #48355c;color:#f9e9ff}button:hover{filter:brightness(1.14)}button:disabled{opacity:.65;cursor:wait}
+.metrics,.columns{display:grid;gap:14px;margin-top:15px}.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.columns{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}
+.metric,.panel{background:linear-gradient(145deg,#251a35,#1b1528);border:1px solid var(--line);border-radius:16px;padding:16px}.metric{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:center}.metric .tile{grid-row:span 2}.metric:nth-child(2) .tile{background:linear-gradient(145deg,#23584f,#308f75)}.metric:nth-child(3) .tile{background:linear-gradient(145deg,#8c4078,#b64f91)}.metric span{color:var(--muted);font-size:12px}.metric strong{font-size:25px;line-height:1.08}.metric small{font-size:12px}
+.panel h2{margin-bottom:8px}.panel p{font-size:13px}.chart{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:15px}.chart-day{display:grid;justify-items:center;gap:5px;font-size:11px;color:var(--muted)}.bar-track{height:92px;width:min(78%,36px);background:repeating-linear-gradient(to top,#332643 0 1px,transparent 1px 25%);display:flex;align-items:end}.bar{width:100%;border-radius:7px 7px 3px 3px;background:linear-gradient(#f98bd1,#9253ea)}
+.goal{display:grid;justify-items:center;text-align:center;gap:9px}.ring{width:108px;aspect-ratio:1;border-radius:50%;background:conic-gradient(#f087df var(--progress),#362847 0);padding:8px}.ring>div{width:100%;height:100%;border-radius:50%;background:#231931;display:grid;align-content:center}.ring strong{font-size:23px}
+.workouts{margin-top:15px}.workout{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line);margin-top:8px}.workout-text{flex:1;min-width:0;overflow-wrap:anywhere}.workout-text small{display:block}.pill{background:#3c2b4e;color:#edcdfb;border-radius:20px;padding:4px 9px;font-size:12px;white-space:nowrap}.pill.done{background:#1e4037;color:var(--mint)}.row-actions,.buttons{display:flex;gap:6px}.icon{padding:5px 10px;min-width:34px}.notice,.empty{padding:10px 13px;background:#2c203c;border-radius:10px;margin:10px 0}
+.auth{width:min(960px,calc(100% - 32px));margin:clamp(16px,8vh,70px) auto;display:grid;grid-template-columns:1.2fr 1fr;background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden}.auth-photo{padding:30px;min-height:480px;display:grid;align-content:space-between;background-position:center}.auth-form{padding:clamp(20px,4vw,50px);align-self:center}.auth-form h2{font-size:32px}.auth-form form,.auth-form p{margin-top:15px}
+dialog{max-height:90vh;width:min(460px,calc(100% - 28px));border:1px solid #6b4784;border-radius:18px;background:#251931;color:var(--text);padding:24px}dialog::backdrop{background:#09050dd0}dialog h2{margin-bottom:12px}
+label{display:grid;gap:5px;margin:0 0 12px;color:#f2dff8;font-weight:650}input,select,textarea{display:block;width:100%;min-width:0;border:1px solid #593d6b;color:var(--text);background:#160f21;border-radius:9px;padding:9px}textarea{resize:vertical}.pair,.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.form-grid .wide{grid-column:1/-1}.form-grid button{justify-self:start}.buttons{justify-content:flex-end;margin-top:14px}.inline-form{display:flex;align-items:end;gap:10px}.inline-form label{max-width:180px}
+@media(max-width:850px){.layout{grid-template-columns:205px minmax(0,1fr)}aside{padding:18px 10px}nav a{font-size:12px}}
+@media(max-width:760px){.layout,.auth{display:block}aside{padding:12px 15px;gap:10px;border-right:0;border-bottom:1px solid var(--line);display:block;position:static;max-height:none;overflow:visible}nav{margin-top:10px;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}nav a{font-size:11px;gap:4px;justify-content:center;padding:5px}.logout{margin:8px 0 0}.hero{padding:18px;background-position:65% center}.auth-photo{min-height:240px}.metric{grid-template-columns:1fr;gap:4px;padding:10px}.metric .tile{grid-row:auto;width:30px;height:30px}.metric strong{font-size:22px}}
+@media(max-width:500px){.columns{grid-template-columns:1fr}.workout{flex-wrap:wrap}.row-actions{width:100%;justify-content:flex-end}.section-head .primary{font-size:12px;padding:7px}.form-grid,.pair{grid-template-columns:1fr}.inline-form{align-items:stretch;flex-direction:column}}
+
+/* Extended SportLife modules */
+.exercise-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0}.exercise-card,.plan-card{overflow:hidden;border:1px solid var(--line);border-radius:15px;background:#1a1428}.exercise-card>img,.exercise-video{display:block;width:100%;height:155px;object-fit:cover;border:0;background:#100b18}.exercise-card-body{padding:13px}.exercise-card h3,.plan-card h3{font-size:16px;margin:9px 0 5px}.exercise-card p{min-height:55px;font-size:13px;margin:6px 0}.exercise-card-body .button-link{display:inline-flex;margin-top:10px}.select-exercise{display:flex;align-items:center;gap:8px;margin-top:12px}.select-exercise input{width:auto}.coach-tip{display:flex;gap:12px;padding:13px;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:#211832}.coach-tip>span{color:var(--pink);font-size:20px}.coach-tip p{color:var(--text)}.disclaimer{margin-top:15px;font-size:12px}.button-link{display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;border-radius:10px;font-weight:700}.plan-card{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;padding:16px;margin-top:12px}.plan-card ul{margin:8px 0 0;padding-left:20px;color:var(--muted)}.nutrition-preview{display:grid;gap:5px;border:1px solid #5a3a70;background:#21172f;border-radius:12px;padding:12px}.nutrition-preview span{font-size:18px;color:var(--mint);font-weight:800}.nutrition-preview small{font-size:12px}.form-grid .wide{grid-column:1/-1}
+@media(max-width:760px){.plan-card{display:block}.plan-card form{margin-top:12px}.exercise-card p{min-height:0}}
+
+/* Жарық тақырып және жаңартылған беттер */
+body[data-theme="light"]{color-scheme:light;--bg:#f4f1f8;--panel:#ffffff;--line:#ded5e8;--text:#241b2d;--muted:#6e6477;background:radial-gradient(ellipse at 85% 0,#eadcf5 0,transparent 50%),var(--bg);color:var(--text)}
+body[data-theme="light"] aside{background:#fff;border-color:var(--line)}
+body[data-theme="light"] nav a{color:#62576b}body[data-theme="light"] nav a:hover,body[data-theme="light"] nav .active{background:#f0e7f8;border-color:#d8c4e9;color:#2b1c37}
+body[data-theme="light"] .metric,body[data-theme="light"] .panel,body[data-theme="light"] .exercise-card,body[data-theme="light"] .plan-card{background:#fff;border-color:var(--line)}
+body[data-theme="light"] input,body[data-theme="light"] select,body[data-theme="light"] textarea{background:#fff;color:#241b2d;border-color:#cfc2da}
+body[data-theme="light"] .secondary,body[data-theme="light"] .quiet,body[data-theme="light"] .icon{background:#f0e8f6;color:#352541;border-color:#d8c9e3}
+body[data-theme="light"] .ring>div{background:#fff}body[data-theme="light"] .coach-tip,body[data-theme="light"] .nutrition-preview{background:#f8f3fb;border-color:#dfd1e9}
+body[data-theme="light"] dialog{background:#fff;color:#241b2d}body[data-theme="light"] label{color:#352541}
+.nutrition-summary{display:flex;align-items:center;gap:20px;padding:12px 0 18px}.nutrition-ring{width:132px;flex:none}.calorie-total{display:block;font-size:clamp(20px,3vw,28px);margin:4px 0}.progress-status{border-left:4px solid var(--mint)}.progress-status h2{margin:5px 0 8px}.exercise-video{height:190px}.nutrition-summary p{margin-top:5px}
+@media(max-width:500px){.nutrition-summary{align-items:flex-start;flex-direction:column}.nutrition-ring{width:112px}}
+
+/* Жаттығуларды сүзу және прогресс статистикасы */
+.filter-form{margin-top:16px}.filter-form .buttons{justify-content:flex-start}.progress-track{height:12px;margin:16px 0 8px;border-radius:20px;background:#382a4d;overflow:hidden}.progress-fill{height:100%;border-radius:20px;background:linear-gradient(90deg,#ad78ff,#ff8dd7)}.category-stat{margin-top:13px}.category-stat>div:first-child{display:flex;justify-content:space-between;gap:12px;font-size:13px}.category-stat .progress-track{height:8px;margin:6px 0 0}.category-stat strong{color:var(--pink)}
+body[data-theme="light"] .progress-track{background:#e9dfef}
+
+/* Registration onboarding */
+.onboarding-note{padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:#2b1e3c;color:var(--muted);font-size:13px;margin:12px 0}
+.auth-form .form-grid{margin-top:10px}.auth-form .form-grid label{min-width:0}.auth-form .form-grid .wide{grid-column:1/-1}
+@media(max-width:760px){.auth-form .form-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.auth-form .form-grid{grid-template-columns:1fr}}
+
+
+/* Единый набор оформления значков бокового меню на всех страницах */
+.layout aside nav a{display:flex;align-items:center;gap:11px;min-height:42px;padding:8px 11px;font-size:13px;line-height:1.25;}
+.layout aside nav a .nav-icon{display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 24px;width:24px;height:24px;margin:0;padding:0;border:0;background:transparent!important;border-radius:0;color:#ad78ff!important;font-family:Arial,"Segoe UI Symbol",sans-serif!important;font-size:19px!important;font-weight:500!important;line-height:1!important;text-align:center;opacity:1!important;}
+.layout aside nav a .nav-label{display:inline;min-width:0;color:inherit;font:inherit;}
+.layout aside nav a:hover .nav-icon,.layout aside nav a.active .nav-icon{color:#ad78ff!important;}
+body[data-theme="light"] .layout aside nav a .nav-icon{color:#ad78ff!important;}
+@media(max-width:760px){.layout aside nav a{gap:5px;min-height:48px;padding:6px 4px;flex-direction:column;font-size:11px;}.layout aside nav a .nav-icon{flex:0 0 22px;width:22px;height:22px;font-size:19px!important;}.layout aside nav a .nav-label{text-align:center;}}
+
+
+/* Бірыңғай бейне кітапханасы және әкімші панелі */
+.exercise-video{display:block;width:100%;height:210px;object-fit:contain;background:#0c0912;border:0;border-bottom:1px solid var(--line);}
+.admin-upload{margin:16px 0;}
+.admin-upload .form-grid{margin-top:16px;}
+.admin-upload input[type=file]{padding:10px;background:#160f21;border-style:dashed;}
+.admin-exercise{align-items:center;}
+.admin-exercise .icon{flex:0 0 38px;}
+body[data-theme="light"] .exercise-video{background:#eee9f3;}
+body[data-theme="light"] .admin-upload input[type=file]{background:#fff;}
+@media(max-width:760px){.exercise-video{height:190px;}}
+
+/* Әкімші бейне жүктеуінің қазақша файл таңдағышы */
+.upload-field{display:grid;gap:8px;align-content:start}
+.field-title{font-weight:650;color:var(--text)}
+.visually-hidden-file{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.file-picker{display:inline-flex;align-items:center;justify-content:center;width:max-content;max-width:100%;padding:10px 15px;border:1px dashed #9a70b8;border-radius:10px;background:#2b1e3c;color:#fff;cursor:pointer}
+.file-picker:hover{filter:brightness(1.15)}
+.file-status,.upload-feedback{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.upload-feedback{margin:0;min-height:0}
+body[data-theme="light"] .file-picker{background:#f0e8f6;color:#352541;border-color:#b99bce}
+
+/* Әкімші видео жазбаларын өңдеу */
+.edit-exercise{position:relative}
+.edit-exercise summary{cursor:pointer;list-style:none}
+.edit-exercise summary::-webkit-details-marker{display:none}
+.edit-exercise-form{min-width:min(560px,78vw);margin-top:12px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.admin-exercise .buttons{align-items:flex-start}
+@media(max-width:600px){.edit-exercise-form{min-width:min(86vw,420px)}.admin-exercise{align-items:flex-start}}
+
+/* Water Tracker, Body Tracker және Workout Calendar */
+.water-summary{display:flex;align-items:center;gap:22px;padding:18px 0 10px}.water-ring{width:142px;flex:none;background:conic-gradient(#7fe6bc var(--progress),#362847 0)}.water-ring>div{background:#231931}.water-total{display:block;font-size:clamp(22px,3vw,30px)}.water-add-form{display:flex;align-items:end;gap:9px;flex-wrap:wrap;margin-top:18px}.water-add-form label{width:160px;margin:0}.water-add-form button{white-space:nowrap}.water-tile{background:linear-gradient(145deg,#23584f,#308f75);font-size:22px}.calendar-nav{display:flex;gap:7px}.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:8px}.calendar-weekdays{text-align:center;color:var(--muted);font-size:12px}.calendar-day{min-height:92px;padding:7px;border:1px solid var(--line);border-radius:9px;background:#21182e;min-width:0}.calendar-day>strong{display:block;font-size:13px;margin-bottom:5px}.calendar-day.outside{opacity:.38}.calendar-day.today{border-color:var(--pink);box-shadow:inset 0 0 0 1px var(--pink)}.calendar-event{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px;padding:3px 5px;border-radius:5px;background:#49345f;color:#f4ddff;margin-top:3px}.calendar-event.done{background:#1e493c;color:#a4f0d2}.calendar-legend{display:flex;gap:18px;margin-top:12px;font-size:12px}.calendar-legend span:first-child{color:#c9a6ee}.calendar-legend span:last-child{color:#7fe6bc}body[data-theme="light"] .calendar-day{background:#faf7fc}body[data-theme="light"] .water-ring>div{background:#fff}body[data-theme="light"] .calendar-event{background:#eee2f7;color:#573a70}body[data-theme="light"] .calendar-event.done{background:#dff4e9;color:#23664e}
+@media(max-width:600px){.calendar-day{min-height:65px;padding:4px}.calendar-event{font-size:9px;padding:2px}.calendar-grid{gap:3px}.water-summary{align-items:flex-start}.water-ring{width:112px}.water-add-form label{width:100%}.calendar-nav .button-link{padding:7px 10px}}
